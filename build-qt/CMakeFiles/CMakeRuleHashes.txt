@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+2c59e657f3a6991d85a98e8220a31550 CMakeFiles/strataui-qt_autogen
+98af82a6613e762a5afc6fdc45704191 strataui-qt_autogen/timestamp

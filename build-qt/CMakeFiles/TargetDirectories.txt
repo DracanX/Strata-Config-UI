@@ -1,0 +1,5 @@
+/home/dracanx/Downloads/StrataUI-cpp/build-qt/CMakeFiles/strataui-qt.dir
+/home/dracanx/Downloads/StrataUI-cpp/build-qt/CMakeFiles/edit_cache.dir
+/home/dracanx/Downloads/StrataUI-cpp/build-qt/CMakeFiles/rebuild_cache.dir
+/home/dracanx/Downloads/StrataUI-cpp/build-qt/CMakeFiles/strataui-qt_autogen_timestamp_deps.dir
+/home/dracanx/Downloads/StrataUI-cpp/build-qt/CMakeFiles/strataui-qt_autogen.dir
